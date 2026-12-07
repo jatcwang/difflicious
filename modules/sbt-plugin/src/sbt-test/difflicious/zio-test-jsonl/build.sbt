@@ -6,7 +6,7 @@ ThisBuild / diffliciousCliAutoDependency := false
 
 libraryDependencies ++= Seq(
   "com.github.jatcwang" %% "difflicious-zio-test" % sys.props("plugin.version"),
-  "dev.zio" %% "zio-test-sbt" % "2.1.26",
+  "dev.zio" %% "zio-test-sbt" % "2.1.27",
 ).map(_ % Test)
 
 Test / diffliciousScalaTestJsonlReporterEnabled := false
