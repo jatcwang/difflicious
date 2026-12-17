@@ -14,7 +14,7 @@ val declineVersion = "2.6.2"
 val jlineVersion = "4.7.1"
 val scalatestVersion = "3.2.20"
 val weaverVersion = "0.13.2"
-val zioVersion = "2.1.27"
+val zioVersion = "2.1.28"
 val hearthVersion = "0.4.3"
 val jsoniterScalaVersion = "2.43.0"
 
